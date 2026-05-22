@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title }} | Jim Mundy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-name">Jim Mundy</a>
+      <div class="nav-links">
+        <a href="/">About</a>
+        <a href="/blog/">Blog</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-wrap">
+    {{ content | safe }}
+  </div>
+
+  <footer>
+    <p>Jim Mundy &nbsp;·&nbsp; Richmond, Virginia &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jimmundy/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </footer>
+
+</body>
+</html>

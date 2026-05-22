@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+
+<a href="/blog/" class="back-link">← All Posts</a>
+
+<div class="post-header">
+  <p class="post-category">{{ category }}</p>
+  <h1>{{ title }}</h1>
+  <p class="post-date">{{ page.date | dateFilter }}</p>
+</div>
+
+<div class="post-body">
+  {{ content | safe }}
+</div>
